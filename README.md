@@ -1,9 +1,9 @@
-## Hi there 👋
+## Hi, I'm Jackie 👋
 
-I'm Jackie, a software developer based in the UK.
+I'm a software developer in the UK. I work at an e-commerce agency whose clients each turn over £1bn+ a year, and I'm on the teams that build for Tractor Supply and AO.
 
-I build stuff on the web mainly on the frontend, however I have worked across the full stack in all my teams. 
+I build stuff for the web, mostly on the frontend, though I've worked across the full stack on every team I've been on.
 
-I am currently studying DSA & System Design. I am doing my best to maintain a daily streak on [Leetcode](https://leetcode.com/u/hightowel/).
+Right now I'm learning more of the backend (PostgreSQL, FastAPI and system design) to understand how to build systems at scale.
 
-I use React, TypeScript, Python.
+I mainly use React, TypeScript and Python.
